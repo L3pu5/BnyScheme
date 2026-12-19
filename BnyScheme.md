@@ -140,7 +140,7 @@ All remaining values through to 9 are reserved for internal use to BnyScheme. Va
 
 ## Labels
 
-Labels within BnyScheme should be `case insensitive`. Labels are presented here with case for legibility. The following table details the expanded forms of Labels within BnyScheme. Warning labels, which contain the reserved character '!', or '~' followed by a string are defined on their own. 
+Labels within BnyScheme should be `case insensitive`. Labels are presented here with case for legibility. The following table details the expanded forms of Labels within BnyScheme. Warning labels, which contain the reserved character `!`, or `~` followed by a string are defined on their own. 
 
 ### Label Ordering
 
@@ -156,7 +156,7 @@ Vectors within BnyScheme `may` be in any order but labels `should` take the foll
 - An optional Integrity block
 
 #### Warnings 
-Labels starting with '!' and '~'  are reserved for use by BnyScheme for warnings. Codes starting with '!' are shorthand for 'warning contains'. Codes starting with '~' shorthand for 'warning may contain'. 
+Labels starting with '!' and '~'  are reserved for use by BnyScheme for warnings. Codes starting with `!` are shorthand for 'warning contains'. Codes starting with `~` shorthand for 'warning may contain'. 
 
 ### Label Tables
 
