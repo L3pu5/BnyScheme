@@ -179,7 +179,7 @@ The following are reserved static labels.
 | Ch    | cholesterolContent        |
 | Sg    | Sugars                    |
 
-The following are flabs. 
+The following are flags. 
 | flag | Meaning |
 | -- | -- |
 | Ve    | Vegan`**`                 |
